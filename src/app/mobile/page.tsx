@@ -11,7 +11,7 @@ import IntrinsicsList from "@/components/Intrinsics/IntrinsicsList";
 import { addToast } from "@heroui/react";
 import { mergeTotalMastery } from "@/components/Items/mergeTotalMastery";
 import ItemSearch from "@/components/Search/ItemSearch";
-import NavbarMobile from "@/components/NavbarMobile";
+import NavbarMobile from "@/components/navbarMobile";
 
 export default function Home() {
   const [allMasteryData, setAllMasteryData] = useState<TotalMastery>(() => new TotalMastery);
