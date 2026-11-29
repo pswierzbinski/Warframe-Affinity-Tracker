@@ -35,7 +35,7 @@ const ItemSearch: React.FC<SearchProps> = ({ mobile }) => {
           placeholder="Enter the item name"
           value={value}
           color="primary"
-          className="w-38"
+          className="w-44"
           onValueChange={setValue}
           isClearable
           classNames={{
